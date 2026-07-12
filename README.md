@@ -1,10 +1,10 @@
 # DontPressButton
 
-2D 平台跳跃 Unity 项目。包含玩家移动/跳跃/冲刺、摄像跟随、关卡编辑工具与首关内容。
+2D 平台跳跃 Unity 项目。包含玩家移动/跳跃/冲刺、摄像跟随、关卡编辑工具等内容。
 
 ## 环境要求
 
-- **Unity 2022.3.62f1**（推荐与项目一致）
+- **Unity 2022.3.62f1c1**（推荐与项目一致）
   - 项目版本见 `ProjectSettings/ProjectVersion.txt`
   - 中国版 `2022.3.62f1c1` 与国际版 `2022.3.62f1` 通常可互相打开
 - **渲染管线**：URP 2D（依赖已写在 `Packages/manifest.json`）
@@ -12,8 +12,8 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/jh489/DontPressButton.git
-cd DontPressButton
+git clone https://github.com/wjn18/Don-t-Press-The-Button.git
+cd Don-t-Press-The-Button
 ```
 
 1. 打开 **Unity Hub** → **Add project from disk**，选择项目根目录
@@ -21,7 +21,7 @@ cd DontPressButton
 3. 在 Project 窗口打开场景：**`Assets/Levels/Level_001.unity`**
 4. 点击 **Play** 运行
 
-> 请优先使用 `Level_001`。`Assets/Scenes/SampleScene.unity` 为开发测试场景，缺少关卡初始化与摄像跟随，体验不完整。
+> 请优先使用 `Level_001`。`Assets/Scenes/SampleScene.unity` 仅作为测试场景。
 
 ## 操作说明
 
@@ -51,7 +51,7 @@ Assets/
 
 - 每个关卡场景根节点为 **LevelRoot**，包含出生点（SpawnPoint）、终点（Goal）等标记
 - 进入 Play 后，`LevelBootstrap` 会根据出生点生成或重置玩家位置
-- 使用菜单 **DontPressButton → Level Editor** 可创建与管理关卡
+- 使用菜单 **Window → 关卡编辑器** 可创建与管理关卡
 
 ## 常见问题
 
@@ -69,4 +69,4 @@ A: 不需要。该插件为本地开发工具，未包含在仓库中，不影�
 
 ## 仓库
 
-https://github.com/jh489/DontPressButton
+https://github.com/wjn18/Don-t-Press-The-Button
